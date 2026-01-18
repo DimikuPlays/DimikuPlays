@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🚦Dimiku
+I'm an trainee accountant who has a hobby for: </br>
+modding, programming and gaming in my free time.</br>
+My favorite games right now are Wuthering Waves, Duet Night Abyss and Sonic Racing CrossWorlds. </br>
+All projects are in the planning phase since i am new to certain or returning back to the Community.
 
-<!--
-**DimikuPlays/DimikuPlays** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## ⚙️Tools
+List of Tools i use in Badge form: **(WIP!)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔢Stats
+Badges of my Stats and Github Trophies **(WIP!)**
+
+
+## 💡List of Projects ideas
+ - [ ] Complete Profile
+ - [ ] WiiU Menu Modding
+ - [ ] RPG Maker MZ Project
+ - [ ] New Super Mario Bros U Modding?
+ - [ ] Wuthering Waves Project?
+ - [ ] Duet Night Abyss Project?
